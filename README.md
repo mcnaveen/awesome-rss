@@ -21,6 +21,7 @@ Collection of RSS feeds I follow 🗂
 - https://www.smashingmagazine.com/feed
 - https://www.makeuseof.com/feed/
 - https://joshghent.com/rss.xml
+- https://www.mooncatcherwire.com/feed.xml
 
 ### Tech Updates
 - https://mashable.com/feeds/rss/all
