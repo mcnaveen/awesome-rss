@@ -28,6 +28,7 @@ Collection of RSS feeds I follow 🗂
 - https://techcrunch.com/feed/
 - https://www.theverge.com/rss/frontpage
 - https://joho-todai.com/en/rss/
+- https://lidnight.app/intel/feed-en.xml
 
 ### Development
 - https://phppot.com/feed/
